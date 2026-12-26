@@ -3,7 +3,7 @@
   Keep this file in the root of the public repository named: umarj01
   Supporting artwork lives in ./assets/
 --><p align="center">
-  <img src="./assets/hero-preview.png" alt="Umar Javaid — Software Engineering Student, Full-Stack Web Developer, and Cybersecurity Enthusiast" width="100%" />
+  <img src="./hero-preview.png" alt="Umar Javaid — Software Engineering Student, Full-Stack Web Developer, and Cybersecurity Enthusiast" width="100%" />
 </p><p align="center">
   <a href="https://omiii.vercel.app">
     <img src="https://img.shields.io/badge/PORTFOLIO-7955E8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
