@@ -1,197 +1,117 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,45:171B35,100:6941C6&text=UMAR%20JAVAID&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20DIGITAL%20EXPERIENCES&descSize=13&descAlignY=59&animation=fadeIn" alt="Umar Javaid" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080B16,35:171B35,70:49318B,100:8B5CF6&text=UMAR%20JAVAID&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20FULL-STACK%20%2F%20CYBERSECURITY&descSize=13&descAlignY=58&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=250\&color=0:080B16,35:171B35,70:49318B,100:8B5CF6\&text=UMAR%20JAVAID\&fontSize=68\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEERING%20%2F%20FULL-STACK%20%2F%20CYBERSECURITY\&descSize=13\&descAlignY=58\&animation=twinkling)" alt="Umar Javaid"/>
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Full-Stack+Web+Developer;Cybersecurity+Enthusiast;Building.+Breaking.+Learning.+Improving." alt="Introduction animation" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+digital+experiences.;Exploring+the+world+of+cybersecurity.;Turning+curiosity+into+code.;Always+learning.+Always+evolving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=20\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+digital+experiences.;Exploring+the+world+of+cybersecurity.;Turning+curiosity+into+code.;Always+learning.+Always+evolving)." alt="Animated introduction"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://omiii.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://github.com/umarj01">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\<a href="[https://github.com/umarj01](https://github.com/umarj01)">\<img src="[https://img.shields.io/badge/GITHUB-Explore-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Explore-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
+\<a href="[https://omiii.vercel.app](https://omiii.vercel.app)">\<img src="[https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>\</a>
+\<img src="[https://img.shields.io/badge/LOCATION-PAKISTAN-1F6B52?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-PAKISTAN-1F6B52?style=for-the-badge\&logo=googlemaps\&logoColor=white)" alt="Pakistan"/>
 
-<br/><br/>
+\</div>
 
-`SOFTWARE ENGINEERING` &nbsp;·&nbsp; `FULL-STACK DEVELOPMENT` &nbsp;·&nbsp; `CYBERSECURITY`
+\<br/>
 
-</div>
+\<div align="center">
 
----
+# ABOUT ME
 
-## 01 / THE PERSON BEHIND THE CODE
+\</div>
 
-I'm Umar Javaid, a Software Engineering student at Virtual University of Pakistan with an interest in building meaningful digital products and understanding the technology that powers and protects them.
+I'm Umar Javaid — a Software Engineering student at Virtual University of Pakistan, passionate about building useful digital products and exploring the technology behind secure systems.
 
-I enjoy working across the development stack — from designing responsive interfaces to connecting backend services and exploring the security principles behind modern applications.
+I enjoy creating modern web experiences, solving technical problems, and continuously expanding my understanding of software development and cybersecurity.
 
-My approach is simple: **build things, understand how they work, and keep getting better.**
+\<br/>
 
-- **Development:** Building web applications with React, Next.js, TypeScript, and Node.js.
-- **Security:** Exploring cybersecurity, SOC fundamentals, and penetration-testing concepts in authorized learning environments.
-- **Systems:** Strengthening my understanding of Linux, networking, and operating systems.
-- **Growth:** Continuously learning, experimenting, and turning ideas into practical projects.
+\<div align="center">
 
----
+\<img src="[https://img.shields.io/badge/01-BUILD-8B5CF6?style=flat-square](https://img.shields.io/badge/01-BUILD-8B5CF6?style=flat-square)" alt="Build"/>  
+\<img src="[https://img.shields.io/badge/02-EXPLORE-0EA5E9?style=flat-square](https://img.shields.io/badge/02-EXPLORE-0EA5E9?style=flat-square)" alt="Explore"/>  
+\<img src="[https://img.shields.io/badge/03-SECURE-16A085?style=flat-square](https://img.shields.io/badge/03-SECURE-16A085?style=flat-square)" alt="Secure"/>  
+\<img src="[https://img.shields.io/badge/04-EVOLVE-F59E0B?style=flat-square](https://img.shields.io/badge/04-EVOLVE-F59E0B?style=flat-square)" alt="Evolve"/>
 
-## 02 / TECHNOLOGY & ENGINEERING
+\<br/>\<br/>
 
-Rather than a collection of technology logos, here's a breakdown of the tools and technical areas I work with.
+*Driven by curiosity. Focused on building. Committed to learning.*
 
-### FRONTEND ENGINEERING
-
-| Technology | Focus |
-|:---|:---|
-| HTML & CSS | Semantic structure and modern styling |
-| JavaScript | Interactive application development |
-| TypeScript | Type-safe development |
-| React | Component-based interfaces |
-| Next.js | Full-stack React applications |
-| Tailwind CSS | Responsive design systems |
-
-### BACKEND & DEVELOPMENT
-
-| Technology | Focus |
-|:---|:---|
-| Node.js | Server-side JavaScript |
-| REST APIs | API integration and communication |
-| Git & GitHub | Version control and collaboration |
-| Postman | API testing |
-| VS Code | Development environment |
-
-### SYSTEMS & NETWORKING
-
-| Technology | Focus |
-|:---|:---|
-| Linux | Command-line and operating-system fundamentals |
-| C++ | Programming and object-oriented concepts |
-| Computer Networking | Network fundamentals |
-| Virtualization | Virtual machine fundamentals |
-
-### CYBERSECURITY
-
-| Area | Learning Focus |
-|:---|:---|
-| Network Security | Network scanning and security fundamentals |
-| Nmap | Network discovery and scanning |
-| Metasploit | Security lab exploration |
-| John the Ripper | Password auditing concepts |
-| SIEM | Security monitoring fundamentals |
-| SOC | Blue-team operations and alert analysis |
-| Penetration Testing | Methodology and authorized lab practice |
-
-<sub>These represent technologies and topics I've studied or worked with, not claims of expert-level proficiency.</sub>
+\</div>
 
 ---
 
-## 03 / SELECTED WORK
+\<div align="center">
 
-<div align="center">
+# THE JOURNEY
 
-### OMIII — PERSONAL PORTFOLIO
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Frontend+Development;Full-Stack+Engineering;Cybersecurity+Fundamentals;Linux+%26+Networking](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1200\&color=8B5CF6\&center=true\&vCenter=true\&width=600\&lines=Frontend+Development;Full-Stack+Engineering;Cybersecurity+Fundamentals;Linux+%26+Networking)" alt="Areas of interest"/>
 
-<a href="https://omiii.vercel.app">
-<img width="100%" src="https://img.shields.io/badge/OMIII-PERSONAL%20DEVELOPMENT%20PORTFOLIO-171B35?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="OMIII Portfolio"/>
-</a>
-
-</div>
-
-A personal digital space showcasing my development journey, technical interests, and projects.
-
-**Technology:** Next.js · React · Tailwind CSS · Vercel
-
-**Live:** [omiii.vercel.app](https://omiii.vercel.app)
+\</div>
 
 ---
 
-## 04 / CERTIFICATIONS & CONTINUOUS LEARNING
+\<div align="center">
 
-My certifications reflect my interest in both software development and cybersecurity.
+# CERTIFICATIONS
 
-| Certification | Issuer | Score |
-|:---|:---|:---:|
-| Foundations of Cybersecurity | Google | 88.97% |
-| Play It Safe: Manage Security Risks | Google | — |
-| Networks & Network Security | Google | 92.30% |
-| Operating Systems: Power User | Google | 94.58% |
-| Technical Support Fundamentals | Google | 91.27% |
-| React Basics | Meta | 95% |
-| Object-Oriented Programming in C++ | University of London | 84.81% |
-| C++: Classes and Data | University of London, Goldsmiths | 91.87% |
+\<details> \<summary>\<b>Explore my learning achievements\</b>\</summary>
 
----
+| Certification                       | Issuer                           |  Score |
+| :---------------------------------- | :------------------------------- | :----: |
+| Foundations of Cybersecurity        | Google                           | 88.97% |
+| Play It Safe: Manage Security Risks | Google                           |    —   |
+| Networks & Network Security         | Google                           | 92.30% |
+| Operating Systems: Power User       | Google                           | 94.58% |
+| Technical Support Fundamentals      | Google                           | 91.27% |
+| React Basics                        | Meta                             |   95%  |
+| Object-Oriented Programming in C++  | University of London             | 84.81% |
+| C++: Classes and Data               | University of London, Goldsmiths | 91.87% |
 
-## 05 / THE SECURITY SIDE
+\</details>
 
-Beyond application development, I'm building a foundation in cybersecurity.
-
-I am particularly interested in understanding how systems communicate, how vulnerabilities emerge, and how security teams detect and respond to threats.
-
-**Current learning areas**
-
-- Defensive security and blue-team fundamentals.
-- Security operations and SOC workflows.
-- SIEM concepts and security event monitoring.
-- Network discovery and enumeration fundamentals.
-- Penetration-testing methodology in controlled environments.
-
-My goal is to develop a balanced understanding of both building secure applications and protecting the systems behind them.
+\</div>
 
 ---
 
-## 06 / EDUCATION
+\<div align="center">
+
+# EDUCATION
 
 **Bachelor of Software Engineering**
+Virtual University of Pakistan
 
-Virtual University of Pakistan · Pakistan
+\<sub>FSc Pre-Medical · Punjab College (2022–2023)   |   Matriculation · Ideal School (2020–2021)\</sub>
 
-**FSc Pre-Medical**
-
-Punjab College · 2022–2023
-
-**Matriculation**
-
-Ideal School · 2020–2021
+\</div>
 
 ---
 
-## 07 / A LITTLE GITHUB ANIMATION
+\<div align="center">
 
-<div align="center">
+# THE CONTRIBUTION TRAIL
 
-<img width="100%" src="https://raw.githubusercontent.com/umarj01/umarj01/output/github-snake-dark.svg" alt="Animated GitHub contribution snake"/>
+\<img width="100%" src="[https://raw.githubusercontent.com/umarj01/umarj01/output/github-snake-dark.svg](https://raw.githubusercontent.com/umarj01/umarj01/output/github-snake-dark.svg)" alt="Animated GitHub contribution snake"/>
 
-<sub>A little animation celebrating the journey of building and learning.</sub>
-
-</div>
+\</div>
 
 ---
 
-## 08 / LET'S CONNECT
+\<div align="center">
 
-<div align="center">
+# LET'S CONNECT
 
-I'm always interested in connecting with developers, exploring new ideas, and collaborating on meaningful projects.
+\<a href="[https://github.com/umarj01](https://github.com/umarj01)">\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
+\<a href="[https://omiii.vercel.app](https://omiii.vercel.app)">\<img src="[https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>\</a>
 
-<br/>
+\<br/>\<br/>
 
-<a href="https://github.com/umarj01">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://omiii.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
+*“Think creatively. Build intentionally. Secure intelligently.”*
 
-<br/><br/>
+\<br/>
 
-*Curiosity drives innovation. Discipline builds reliability.*
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:8B5CF6,50:30205C,100:080B16&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=160\&section=footer\&color=0:8B5CF6,50:30205C,100:080B16\&animation=twinkling)" alt="Animated footer"/>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:6941C6,50:171B35,100:080B16" alt="Decorative footer"/>
-
-</div>
+\</div>
