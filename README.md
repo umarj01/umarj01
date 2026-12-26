@@ -1,150 +1,95 @@
-<div align="center">
+ <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080B16,35:171B35,70:49318B,100:8B5CF6&text=UMAR%20JAVAID&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20FULL-STACK%20%2F%20CYBERSECURITY&descSize=13&descAlignY=58&animation=twinkling" alt="Umar Javaid"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080B16,35:171B35,70:382477,100:7955E8&text=UMAR%20JAVAID&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20DIGITAL%20EXPERIENCES%20%7C%20EXPLORING%20SECURITY&descSize=13&descAlignY=59&animation=fadeIn" alt="Umar Javaid"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+digital+experiences.;Exploring+the+world+of+cybersecurity.;Turning+curiosity+into+code.;Always+learning.+Always+evolving." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Full-Stack+Web+Developer;Cybersecurity+Enthusiast;Curious+by+nature.+Engineer+by+choice." alt="Animated introduction"/>
 
 <br/><br/>
 
-<a href="https://github.com/umarj01"><img src="https://img.shields.io/badge/GITHUB-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://omiii.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<img src="https://img.shields.io/badge/LOCATION-PAKISTAN-1F6B52?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pakistan"/>
+<a href="https://omiii.vercel.app">PORTFOLIO ↗</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/umarj01">GITHUB ↗</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+PAKISTAN
 
 </div>
 
 <br/>
 
-<div align="center">
+## A LITTLE ABOUT ME
 
-ABOUT ME
+I'm Umar Javaid, a Software Engineering student at Virtual University of Pakistan.
 
-</div>
+I enjoy creating useful things for the web, exploring how software works behind the scenes, and learning how to make digital systems more secure.
 
-I'm Umar Javaid — a Software Engineering student at Virtual University of Pakistan, passionate about building useful digital products and exploring the technology behind secure systems.
-
-I enjoy creating modern web experiences, solving technical problems, and continuously expanding my understanding of software development and cybersecurity.
+I'm interested in the intersection of **engineering, thoughtful design, and cybersecurity**. I believe good software is not just about writing code — it's about solving problems and understanding the systems we build.
 
 <br/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-BUILD-8B5CF6?style=flat-square" alt="Build"/>  
-<img src="https://img.shields.io/badge/02-EXPLORE-0EA5E9?style=flat-square" alt="Explore"/>  
-<img src="https://img.shields.io/badge/03-SECURE-16A085?style=flat-square" alt="Secure"/>  
-<img src="https://img.shields.io/badge/04-EVOLVE-F59E0B?style=flat-square" alt="Evolve"/>
+<sub>MY WORLD</sub>
 
 <br/><br/>
 
-Driven by curiosity. Focused on building. Committed to learning.
+**DESIGNING** &nbsp; / &nbsp; **ENGINEERING** &nbsp; / &nbsp; **SECURING**
+
+<br/>
+
+<sub>Turning curiosity into things that work.</sub>
 
 </div>
 
-<div align="center">
+<br/>
 
-THE JOURNEY
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Frontend+Development;Full-Stack+Engineering;Cybersecurity+Fundamentals;Linux+%26+Networking" alt="Areas of interest"/>
+## THE ACADEMIC SIDE
 
-</div>
+**Bachelor of Software Engineering**
 
-<div align="center">
+Virtual University of Pakistan
 
-CERTIFICATIONS
+<sub>FSc Pre-Medical · Punjab College (2022–2023)</sub>
 
-<details> <summary><b>Explore my learning achievements</b></summary>
+<sub>Matriculation · Ideal School (2020–2021)</sub>
 
-Certification
+<details>
+<summary><b>Certifications & learning milestones</b></summary>
 
-Issuer
-
-Score
-
-Foundations of Cybersecurity
-
-Google
-
-88.97%
-
-Play It Safe: Manage Security Risks
-
-Google
-
-—
-
-Networks & Network Security
-
-Google
-
-92.30%
-
-Operating Systems: Power User
-
-Google
-
-94.58%
-
-Technical Support Fundamentals
-
-Google
-
-91.27%
-
-React Basics
-
-Meta
-
-95%
-
-Object-Oriented Programming in C++
-
-University of London
-
-84.81%
-
-C++: Classes and Data
-
-University of London, Goldsmiths
-
-91.87%
+| Certification | Issuer | Score |
+|:---|:---|:---:|
+| Foundations of Cybersecurity | Google | 88.97% |
+| Play It Safe: Manage Security Risks | Google | — |
+| Networks & Network Security | Google | 92.30% |
+| Operating Systems: Power User | Google | 94.58% |
+| Technical Support Fundamentals | Google | 91.27% |
+| React Basics | Meta | 95% |
+| Object-Oriented Programming in C++ | University of London | 84.81% |
+| C++: Classes and Data | University of London, Goldsmiths | 91.87% |
 
 </details>
 
-</div>
+<br/>
 
 <div align="center">
 
-EDUCATION
-
-Bachelor of Software Engineering
-Virtual University of Pakistan
-
-<sub>FSc Pre-Medical · Punjab College (2022–2023)   |   Matriculation · Ideal School (2020–2021)</sub>
-
-</div>
-
-<div align="center">
-
-THE CONTRIBUTION TRAIL
-
-<img width="100%" src="https://raw.githubusercontent.com/umarj01/umarj01/output/github-snake-dark.svg" alt="Animated GitHub contribution snake"/>
-
-</div>
-
-<div align="center">
-
-LET'S CONNECT
-
-<a href="https://github.com/umarj01"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://omiii.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1300&color=64748B&center=true&vCenter=true&width=600&lines=Keep+building.;Stay+curious.;Never+stop+exploring." alt="Closing animation"/>
 
 <br/><br/>
 
-“Think creatively. Build intentionally. Secure intelligently.”
+<a href="https://github.com/umarj01">GITHUB</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://omiii.vercel.app">PERSONAL WEBSITE</a>
+
+<br/><br/>
+
+*“The best way to predict the future is to build it.”*
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:8B5CF6,50:30205C,100:080B16&animation=twinkling" alt="Animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:7955E8,45:382477,100:080B16&animation=fadeIn" alt="Decorative footer"/>
 
 </div>
