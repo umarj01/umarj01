@@ -1,3 +1,6 @@
+name: Generate contribution snake
+
+on:
   # Regenerate twice daily and whenever this workflow is run manually.
   schedule:
     - cron: "0 */12 * * *"
