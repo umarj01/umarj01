@@ -94,5 +94,5 @@ C++: Classes and Data	University of London, Goldsmiths	91.87%
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/umarj01"><strong>FIND ME ON GITHUB ↗</strong></a>
 </p><p align="center">
-  <img src="./hero-preview.png" alt="Thanks for stopping by. Keep building." width="100%" />
+  <img src="./footer-preview.png" alt="Thanks for stopping by. Keep building." width="100%" />
 </p>
