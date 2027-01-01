@@ -75,7 +75,6 @@
 ![Pentest](https://img.shields.io/badge/Penetration_Testing-222222?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 </div>
-
 ---
 
 ## 🚀 Projects
@@ -86,15 +85,57 @@
 <tr>
 <td align="center" width="50%">
 
-### 🌐 Personal Portfolio Website
+### 🌐 Omii Dev — Personal Portfolio
 
-[![Live](https://img.shields.io/badge/🔗_Live_Demo-omiii.vercel.app-7c3aed?style=for-the-badge)](https://omiii.vercel.app)
+<a href="https://omii.dev">
+<img src="https://img.shields.io/badge/🔗_Live_Demo-omii.dev-7c3aed?style=for-the-badge" />
+</a>
 
-**Stack:** `Next.js` · `React` · `Tailwind CSS` · `Vercel`
+**Stack:** `Astro` · `Vercel` · `Cloudflare`
 
-Designed and deployed a personal portfolio showcasing my development work, built with Next.js and Tailwind CSS, hosted on Vercel. Features a clean, responsive UI with smooth animations and project highlights.
+Building my professional online identity to showcase software development projects, technical skills, and engineering journey. Focused on minimal editorial design, clean typography, responsive layouts, and project storytelling.
 
-`2024 – Present` &nbsp; 🟢 **Active**
+🟢 **Active**
+
+</td>
+<td align="center" width="50%">
+
+### 📚 AIOU Study Material
+
+<a href="https://aiou.omii.dev">
+<img src="https://img.shields.io/badge/🔗_Live_Demo-aiou.omii.dev-15803d?style=for-the-badge" />
+</a>
+
+**Stack:** `Next.js` · `TypeScript` · `Tailwind CSS` · `Payload CMS`
+
+Developing an educational resource platform for Allama Iqbal Open University students, providing study materials, books, assignments, student guides, and admission assistance. Designed with a focus on accessibility and a structured learning experience.
+
+🟢 **Active**
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+### 🎨 Font & Color Inspector
+
+**Type:** `Browser Extension` · `Web Development Tools`
+
+A browser extension designed to help developers and designers inspect typography and color information directly from websites. Focused on making website design analysis easier through an accessible popup interface and practical inspection features.
+
+✅ **Built**
+
+</td>
+<td align="center" width="50%">
+
+### 🖥️ Grok Desktop
+
+**Stack:** `Electron` · `Linux` · `Snapcraft`
+
+A lightweight Linux desktop application that brings Grok AI into a dedicated desktop window by loading the official Grok website. Provides convenient access through the desktop application menu, dock, or taskbar.
+
+✅ **Built**
 
 </td>
 </tr>
@@ -139,24 +180,6 @@ Designed and deployed a personal portfolio showcasing my development work, built
     Ideal School · 2020 – 2021
 ```
 
----
-
-## 🧪 TryHackMe Progress
-
-<div align="center">
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Hacker_Rank-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com)
-
-| 🔴 Room | 📁 Category |
-|---|---|
-| Defensive Security | Blue Team / SOC |
-| Offensive Security | Red Team / Pentest |
-| SIEM Basics | Security Operations |
-| SOC Fundamentals | Security Operations |
-
-</div>
-
----
 
 ## 📊 GitHub Stats
 
