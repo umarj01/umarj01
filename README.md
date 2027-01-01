@@ -10,7 +10,7 @@
 
 ### 💡 About Me
 
-> *Passionate Software Engineering student at Virtual University of Pakistan, building full-stack web experiences by day and exploring offensive security by night. I bridge clean, modern frontends with solid backend logic — while continuously levelling up in cybersecurity through hands-on labs and industry certifications. Currently seeking opportunities to contribute, learn, and grow in both development and security domains.*
+> *Software Engineering student building practical web applications, browser extensions, and Linux desktop tools. Interested in cloud infrastructure, DevOps, and AI-powered application development.*
 
 </div>
 
